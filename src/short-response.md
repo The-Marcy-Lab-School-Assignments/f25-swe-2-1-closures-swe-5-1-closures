@@ -17,7 +17,7 @@ What are the core principles of encapsulation in object-oriented programming?
 
 ### Response 1
 
-The core principles of encapsulation are to combine the **data** and **features** of our program by adding them both to an **object**. This can be done using key value pairs as well as methods, which can be made by declaring functions. This achieves **the separation of concerns**, as the features of our program are seperate from our data and functionality since they are now stored in an object.
+The core principles of encapsulation are to combine the **data** and **features** of our program by adding them both to an **object**. This can be done using **key value pairs** as well as **methods**, which can be made by declaring functions. This achieves **the separation of concerns**, as the features of our program are seperate from our data and functionality since they are now stored in an object.
 
 ---
 
