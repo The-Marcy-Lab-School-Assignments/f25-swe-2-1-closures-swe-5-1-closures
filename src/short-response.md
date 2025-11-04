@@ -17,7 +17,7 @@ What are the core principles of encapsulation in object-oriented programming?
 
 ### Response 1
 
-Your response here...
+The core principles of encapsulation are to combine the **data** and **features** of our program by adding them both to an **object**. This can be done using **key value pairs** as well as **methods**, which can be made by declaring functions. This achieves **the separation of concerns**, as the features of our program are seperate from our data and functionality since they are now stored in an object.
 
 ---
 
@@ -39,7 +39,7 @@ First, define what a **closure** is in your own words and then explain how this 
 
 ### Response 2
 
-Your response here...
+A closure is when a function nested inside another function uses the same references or variables from said outer function. The nested inner function in this example is the callback function inside of the `.map()` invocation, which references the `multiplier` parameter in the declaration of `multiplyNumsBy`.
 
 ---
 
@@ -76,4 +76,24 @@ Finally, update the code snippet above to fix it.
 
 ### Response 3
 
-Your response here...
+The `this` keyword in JavaScript refers to the **object** that the **method** is being invoked on. In the above example, `this` would be referring to the `animal` object that holds the `makeNoise` method. The reason `this.name` and `this.species` are returning `undefined` is because of the syntax of the `makeNoise` method, as it was declared with an arrow function, making `this` use its global scope which would be `undefined`. To fix this code is simple:
+
+```js
+const makeAnimal = (name, species, sound) => {
+    const animal = {
+        name: name,
+        species: species,
+        makeNoise() {
+            console.log(`${this.name} the ${this.species} says ${sound}`)
+        }
+    }
+    return animal;
+}
+
+const betty = makeAnimal('betty', 'cat', 'meow');
+betty.makeNoise(); // betty the cat says meow
+
+const bugs = makeAnimal('bugs', 'bunny', 'whatsup doc');
+bugs.makeNoise(); // bugs the bunny says whatsup doc
+```
+As shown above, by refactoring the method to be declared with a function definition shorthand, `this` will now access the `animal` object instead of its global scope.
