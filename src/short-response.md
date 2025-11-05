@@ -17,7 +17,7 @@ What are the core principles of encapsulation in object-oriented programming?
 
 ### Response 1
 
-Your response here...
+The core principles of encapsulation is to put all the data and the method that operate with said data into one object.
 
 ---
 
@@ -39,8 +39,7 @@ First, define what a **closure** is in your own words and then explain how this 
 
 ### Response 2
 
-Your response here...
-
+A closure is a function that allows codes out of the function access without needing to be within the function. In the example above, the function "multiplyNumsBy" is made to return the inputted array that been multiply by inputted mulitiplier. Then, a variable can be made with the value of the function and added data.
 ---
 
 ## Question 3
@@ -54,7 +53,7 @@ const makeAnimal = (name, species, sound) => {
   const animal = {
     name: name,
     species: species,
-    makeNoise: () => {
+    makeNoise() {
       console.log(`${this.name} the ${this.species} says ${sound}`)
     }
   }
@@ -76,4 +75,6 @@ Finally, update the code snippet above to fix it.
 
 ### Response 3
 
-Your response here...
+1. The "this" keyword is the object that is currently being invoked. "this" is an global object that references object that is attach to it.
+
+2. The reason why the "makeNoise" is returning 'undefined' is because the function "makeNoise" is a Arrow function, arrow funtion are created to grab the variable in the function, thus, not needing "this" to grab it.
